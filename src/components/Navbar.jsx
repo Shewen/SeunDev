@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { FiMenu, FiX, FiArrowUpRight } from 'react-icons/fi'
-import resume from "../assets/resume/Oguntide_Seun_Frontend_React_Developer_CV.pdf";
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
 
@@ -55,13 +54,9 @@ function Navbar() {
               className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
             />
           </NavLink>
-          <a
-  href={resume}
-  download="Oguntide_Seun_Frontend_React_Developer_CV.pdf"
-  className="text-sm font-semibold text-slate-600 transition hover:text-blue-600"
->
-  Resume
-</a>
+ 
+  
+
         </div>
 
         {/* Mobile button */}
