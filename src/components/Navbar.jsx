@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { FiMenu, FiX, FiArrowUpRight } from 'react-icons/fi'
-import resume from "../assets/resume/Oguntide_Seun_Jeremiah_Resume.pdf";
+import resume from "../assets/resume/Oguntide_Seun_Frontend_React_Developer_CV.pdf";
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
 
