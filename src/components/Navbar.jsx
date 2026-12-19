@@ -57,7 +57,7 @@ function Navbar() {
           </NavLink>
           <a
   href={resume}
-  download="Oguntide_Seun_Jeremiah_Resume.pdf"
+  download="Oguntide_Seun_Frontend_React_Developer_CV.pdf"
   className="text-sm font-semibold text-slate-600 transition hover:text-blue-600"
 >
   Resume
